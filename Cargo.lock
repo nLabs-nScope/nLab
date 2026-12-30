@@ -340,9 +340,9 @@ dependencies = [
 
 [[package]]
 name = "nlabapi"
-version = "1.0.5"
+version = "1.0.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "110688978ca3b61d2a93451825f682a40e6149b4e3f87161ca97f54367d7399f"
+checksum = "c2d5e98b8ef182ce2d1e4093a9c321c8b49a43d2b8884a5b4e95bc5b30f616c1"
 dependencies = [
  "clap",
  "dfu-libusb",
