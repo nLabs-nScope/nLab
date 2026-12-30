@@ -6,23 +6,23 @@
 
 /* -------begin customization-------- */
 
-$ch1-color: #27C840;
-$ch2-color: #FF7E28;
-$ch3-color: #00AEEF;
-$ch4-color: #B978FF;
+$ch1-color: rgb(52,210,146);
+$ch2-color: rgb(246,216,97);
+$ch3-color: rgb(58,176,226);
+$ch4-color: rgb(233,102,86);
 
 $ch1-text: black;
 $ch2-text: black;
-$ch3-text: black;
-$ch4-text: black;
+$ch3-text: white;
+$ch4-text: white;
 
 $theme-colors: (
-  primary: #00AEEF,
+  primary: $blue,
   secondary: $gray-400,
-  info: #00AEEF,
-  success: #27C840,
-  warning: #FFC928,
-  danger: #FF7E28,
+  info: rgb(58,176,226),
+  success: rgb(52,210,146),
+  warning: rgb(246,216,97),
+  danger: rgb(233,102,86),
   light: $gray-100,
   dark: $gray-900
 );
